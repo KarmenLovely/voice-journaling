@@ -1,0 +1,47 @@
+name: voice_journaling
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.2
+  flutter_animate: ^4.2.0
+  flutter_bloc: ^9.1.1
+  internet_connection_checker: ^1.0.0+1
+  bloc: ^9.0.0
+  http: ^1.2.0
+  get_it: ^8.0.3
+  flutter_secure_storage: ^9.2.4
+  fl_chart: ^0.71.0
+  flutter_easyloading: ^3.0.5
+  record: ^6.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+dependency_overrides:
+  win32: ^5.5.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  fonts:
+    - family: DM Sans
+      fonts:
+        - asset: assets/fonts/static/DMSans_18pt-Light.ttf
+        - asset: assets/fonts/static/DMSans_18pt-Regular.ttf
+        - asset: assets/fonts/static/DMSans_18pt-Medium.ttf
+        - asset: assets/fonts/static/DMSans_18pt-SemiBold.ttf
+        - asset: assets/fonts/static/DMSans_24pt-Bold.ttf
+        - asset: assets/fonts/static/DMSans_24pt-Black.ttf
+        - asset: assets/fonts/static/DMSans_24pt-ExtraBold.ttf
